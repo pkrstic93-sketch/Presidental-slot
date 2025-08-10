@@ -1,0 +1,2 @@
+# Presidental-slot
+Slot igrica
